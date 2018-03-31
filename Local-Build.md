@@ -2,8 +2,8 @@
 
 Requirements
 - Node v8.1.2 **required**
-- [make](https://www.gnu.org/software/make/) is installed und added to path ([setup for windows](http://gnuwin32.sourceforge.net/downlinks/make.php))
-- [sed](https://www.gnu.org/software/sed/) is installed und added to path ([setup for Windows](http://sourceforge.net/projects/gnuwin32/files//sed/4.2.1/sed-4.2.1-setup.exe/download))
+- [`make`](https://www.gnu.org/software/make/) source file tool ([setup for Windows](http://gnuwin32.sourceforge.net/downlinks/make.php))
+- [`sed`](https://www.gnu.org/software/sed/) text editor ([setup for Windows](http://sourceforge.net/projects/gnuwin32/files//sed/4.2.1/sed-4.2.1-setup.exe/download))
 
 Install packages
 
