@@ -1,1 +1,1 @@
-Welcome to the dcos-docs-site wiki!
+![Logo](https://github.com/mesosphere/dcos-docs-site/blob/master/assets/header--mesosphere-dcos-logo.svg)
